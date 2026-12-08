@@ -1,0 +1,24 @@
+{
+    "Role": {
+        "Path": "/",
+        "RoleName": "EC2-Iris-S3-Read-Role",
+        "RoleId": "AROAXKMNSE3TCEZOFKBZC",
+        "Arn": "arn:aws:iam::503344932582:role/EC2-Iris-S3-Read-Role",
+        "CreateDate": "2026-12-07T07:02:15+00:00",
+        "AssumeRolePolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+                {
+                    "Effect": "Allow",
+                    "Principal": {
+                        "Service": "ec2.amazonaws.com"
+                    },
+                    "Action": "sts:AssumeRole"
+                }
+            ]
+        },
+        "MaxSessionDuration": 3600,
+        "MaxSigninSessionDuration": 3600,
+        "RoleLastUsed": {}
+    }
+}

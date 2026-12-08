@@ -1,0 +1,32 @@
+{
+    "model_name": "iris-classification-model",
+    "model_type": "Logistic Regression",
+    "framework": "scikit-learn",
+    "problem_type": "Multiclass Classification",
+    "feature_names": [
+        "sepal length (cm)",
+        "sepal width (cm)",
+        "petal length (cm)",
+        "petal width (cm)"
+    ],
+    "target_name": "target",
+    "class_names": [
+        "setosa",
+        "versicolor",
+        "virginica"
+    ],
+    "class_mapping": {
+        "0": "setosa",
+        "1": "versicolor",
+        "2": "virginica"
+    },
+    "accuracy": 0.9333333333333333,
+    "training_samples": 120,
+    "testing_samples": 30,
+    "python_library_versions": {
+        "numpy": "2.4.6",
+        "pandas": "3.0.3",
+        "scikit-learn": "1.9.0",
+        "joblib": "1.5.3"
+    }
+}

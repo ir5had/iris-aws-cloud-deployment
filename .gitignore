@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# AWS credentials and private keys
+.aws/
+*.pem
+credentials
+config
+
+# Local deployment configuration
+deployment-config.txt
+ec2-trust-policy.json
+ec2-s3-read-policy.json
